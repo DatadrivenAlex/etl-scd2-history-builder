@@ -1,0 +1,30 @@
+{
+  "observations": [
+    {
+      "key": "A",
+      "day": "2026-01-09",
+      "state": null
+    },
+    {
+      "key": "A",
+      "day": "2026-01-01",
+      "state": {
+        "tier": "standard"
+      }
+    },
+    {
+      "key": "A",
+      "day": "2026-01-03",
+      "state": {
+        "tier": "standard"
+      }
+    },
+    {
+      "key": "A",
+      "day": "2026-01-10",
+      "state": {
+        "tier": "plus"
+      }
+    }
+  ]
+}

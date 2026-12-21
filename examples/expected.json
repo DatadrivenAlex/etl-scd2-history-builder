@@ -1,0 +1,20 @@
+{
+  "history": [
+    {
+      "key": "A",
+      "from": "2026-01-01",
+      "until": "2026-01-09",
+      "state": {
+        "tier": "standard"
+      }
+    },
+    {
+      "key": "A",
+      "from": "2026-01-10",
+      "until": null,
+      "state": {
+        "tier": "plus"
+      }
+    }
+  ]
+}
